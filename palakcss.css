@@ -1,0 +1,277 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+    body{
+  background-color: blanchedalmond;
+#joe{
+    font-size: xx-large;
+    margin-left: 30px;
+    border-radius: 7px;
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-bottom: 3px;
+
+}
+a{
+    margin-right: 100px;
+}
+button{
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+    font-size: medium;
+    padding-right: 18px;
+    padding-left: 18px;
+    border-radius: 5px; 
+}
+p{
+    display: inline;
+}
+#arshad{
+    color: rgb(133, 29, 29);
+font-size: x-large;
+}
+p{
+    font-size: 20px;
+    
+}
+#web{
+    font-size: x-large;
+    
+    
+}
+#kalu{
+    margin-right: 50px;
+}
+#pro{
+    background-color: antiquewhite;
+    color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 100px;
+}
+#hire{
+     padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 50px;
+}
+footer{
+    background-color: rgb(131, 23, 23);
+    padding-top: 70px;
+}
+#me{
+    float: right;
+    height: 300px;
+    margin-right: 200px;
+    border-radius: 10px;
+    border: 2px solid black;
+    
+}
+.container{
+    background: blanchedalmond;
+    height: 100px;
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    background:  blanchedalmond;
+    height: 100px;
+    width: 450px;
+    margin-left: 50px;
+}
+h1{
+    font-size: xx-large;
+    text-align: center;
+}
+.contain{
+    height: 200px;
+    width: 1300px;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+.box1{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 25px 5px black;
+    
+}
+.box2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+     border-radius: 10px;
+     text-align: center;
+      box-shadow: 0px 0px 25px 5px black;
+    
+}
+.box3{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+     border-radius: 10px;
+     text-align: center;
+      box-shadow: 0px 0px 25px 5px black;
+}
+.project{
+    height: 500px;
+    width: 1200px;
+    background-color: rgb(204, 178, 139);
+    border: 2px solid black;
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+.box4{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    margin-bottom: 250px;
+     box-shadow: 0px 0px 25px 5px black;
+     border-radius: 5px;
+     background-image: url("https://th.bing.com/th/id/OIP.u9kp4ddbDy69jr3XhU_nDAHaEN?rs=1&pid=ImgDetMain");
+     background-size: cover;
+     height: 150px;
+}
+.box5{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    margin-top: 250px;
+     box-shadow: 0px 0px 25px 5px black;
+     border-radius: 5px;
+     background-image: url("https://th.bing.com/th/id/OIP.w-yPl8gzl1jU3Q7Isfq7zAHaEa?rs=1&pid=ImgDetMain");
+     background-size: cover;
+     height: 180px;
+}
+.box6{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+     margin-bottom: 250px;
+      box-shadow: 0px 0px 25px 5px black;
+      border-radius: 5px;
+      background-image: url("https://thumbs.dreamstime.com/b/ai-looks-like-human-working-table-laptop-dark-room-281149233.jpg");
+      background-size: cover;
+      width: 250px;
+}
+.box7{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+     margin-top: 250px;
+      box-shadow: 0px 0px 25px 5px black;
+      border-radius: 5px;
+      background-image: url("https://wallpapers.com/images/hd/coding-background-5z97ezjr9j4mq9be.jpg");
+      background-size: cover;
+}
+}
+.box8{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+     margin-bottom: 250px;
+      box-shadow: 0px 0px 25px 5px black;
+      border-radius: 5px;
+      background-image: url("https://www.simplilearn.com/ice9/free_resources_article_thumb/Cutting_Edge_Innovative_AI_Project_Ideas.jpg");
+      background-size: cover;
+      width: 190px;
+      height: 150px;    
+}
+h2{
+    font-size: xx-large;
+    background-color:  rgb(204, 178, 139);
+    text-align: center;
+    border-radius: 10px;
+    
+}
+.end{
+    height: 400px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+    background-color: rgb(190, 164, 124);
+    margin-left: 300px;
+    border: 2px solid black;
+     
+}
+.box9{
+    height: 400px;
+    width: 300px;
+    background-color: rgb(131, 23, 23);
+    color: antiquewhite;
+    font-size: xx-large;
+    text-align: center;
+   
+    
+    
+}
+.rem{
+    font-size: 18px;
+}
+p{
+    font-size: 18px;
+}
+p1{
+    font-size: 18px;
+}
+.login{
+    background-color: antiquewhite;
+    color: brown;
+}
+.box10{
+    height: 400px;
+    width: 300px;
+    background-color: rgb(190, 164, 124);
+    font-size: xx-large;
+    text-align: center;
+    
+}
+p3{
+    font-size: x-large;
+}
+.icon{
+    font-size: 15px;
+    color: rgb(132, 23, 23);
+    margin-top: 50px;
+    margin-right: 50px;
+    
+}
+.facebook{
+     display: flex;
+    justify-content: center;
+   
+}
+.instagram{
+     display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+.twitter{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
